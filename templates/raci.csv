@@ -1,0 +1,11 @@
+activity,executive_sponsor,governance_lead,data_owner,data_steward,ai_use_case_owner,legal,privacy,security,risk,technology_partner,notes
+Approve a new or revised standard,A,R,C,C,I,C,C,C,C,C,One accountable role. A is the executive sponsor.
+Submit an AI use-case intake,I,A,C,C,R,I,I,I,I,C,Data owner and steward are consulted on the data in the use. Technology is consulted when a platform or vendor is involved.
+Record a tier when every Tier 1 condition is met and none is in doubt,I,A/R,I,I,C,I,I,I,I,I,A/R means the governance lead is both accountable and responsible. If any Tier 1 condition is in doubt use the next row.
+Assign a tier in every other case,I,A,C,C,C,C,C,C,R,C,Risk recommends the tier. The governance lead records it.
+Approve Tier 1 production use,I,A,I,I,R,I,I,I,I,I,"A new tool or vendor moves security and technology to C. Any effect on a person, external statement, or contract moves legal and privacy to C and the use is no longer this row."
+Approve Tier 2 production use,I,A,C,C,R,I,C,C,C,C,"Legal is I unless the use creates a contract, makes an external statement, or affects a person. Those facts add a legal consult. They change the tier only when a Tier 3 or Tier 4 condition is met. A reviewed external communication can stay Tier 2 under condition 2.3."
+Approve Tier 3 or Tier 4 production use,A,R,C,I,C,C,C,C,C,C,Council decision. The use-case owner does not approve their own use.
+Grant a Tier 1 or Tier 2 exception,I,A,C,I,R,I,C,C,C,C,Time-bounded. The governance lead cannot lower a Tier 3 or Tier 4 fact pattern into this row.
+Grant a Tier 3 or Tier 4 exception,A,R,C,I,C,C,C,C,C,C,Sponsor is accountable. A granted exception requires a compensating control and an expiry.
+Sign off the KPI pack,A,R,C,C,C,I,I,I,C,I,The pack may report a measure as not available. Do not fill blanks with invented numbers.
